@@ -39,10 +39,7 @@ jobs:
       # Authenticates and pushes the package straight to repository package registry
       - name: Publish to GitHub Packages
         run: |
-          dotnet nuget add source "https://github.com/TxbiG/index.json" \
-            --name "GitHub" \
-            --username "${{ github.repository_owner }}" \
-            --password "${{ secrets.GITHUB_TOKEN }}" \
-            --store-password-in-clear-text
-
-          dotnet nuget push ./dist/*.nupkg --source "GitHub" --skip-duplicate
+          dotnet nuget push ./dist/*.nupkg \
+            --source "https://github.com{{ github.repository_owner }}/index.json" \
+            --api-key "${{ secrets.GITHUB_TOKEN }}" \
+            --skip-duplicate
