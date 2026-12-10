@@ -18,10 +18,11 @@ Comprehensive documentation is available in the [`docs/`](./docs) directory:
 - [API cheatsheet](docs/API_Cheatsheet.md)
 
 ## Compiling
+- .NET 10 SDK (C# 14) *(or .NET 8 LTS+)*
 - CMake 3.20 or newer.
-- Moss framework 0.1.0
+- CMoss Framework
 - C#
-- C++ 17
+- C 99
 
 ## License
 The project is distributed under the [MIT license](/LICENSE).
