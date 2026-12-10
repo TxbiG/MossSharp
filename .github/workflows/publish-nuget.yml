@@ -39,7 +39,7 @@ jobs:
       # Authenticates and pushes the package straight to repository package registry
       - name: Publish to GitHub Packages
         run: |
-          dotnet nuget add source "https://github.com{{ github.repository_owner }}/index.json" \
+          dotnet nuget add source "https://github.com/TxbiG/index.json" \
             --name "GitHub" \
             --username "${{ github.repository_owner }}" \
             --password "${{ secrets.GITHUB_TOKEN }}" \
