@@ -32,11 +32,6 @@
     
     <RepositoryType>git</RepositoryType>
     <RepositoryUrl>https://github.com/TxbiG/MossSharp</RepositoryUrl>
-    <!-- GitHub Packages requires this explicit node structure below to link packages correctly: -->
-    <Repository>
-      <Type>git</Type>
-      <Url>https://github.com</Url>
-    </Repository>
     
     <PackageProjectUrl>https://github.com/TxbiG/MossSharp</PackageProjectUrl>
     <IsPackable>true</IsPackable>
