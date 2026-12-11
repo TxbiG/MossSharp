@@ -37,8 +37,8 @@ jobs:
       - name: Checkout Moss
         uses: actions/checkout@v4
         with:
-          repository: TxbiG/Moss
-          path: Moss
+          repository: TxbiG/CMoss
+          path: CMoss
           submodules: recursive
 
       - name: Install Linux dependencies
@@ -94,13 +94,13 @@ jobs:
           mkdir -p "runtimes/${{ matrix.rid }}/native"
 
           if [[ "${{ runner.os }}" == "Windows" ]]; then
-            cp ../Moss/build/Release/moss.dll \
+            cp ../CMoss/build/Release/moss.dll \
               "runtimes/${{ matrix.rid }}/native/"
           elif [[ "${{ runner.os }}" == "Linux" ]]; then
-            cp ../Moss/build/libmoss.so \
+            cp ../CMoss/build/libmoss.so \
               "runtimes/${{ matrix.rid }}/native/"
           elif [[ "${{ runner.os }}" == "macOS" ]]; then
-            cp ../Moss/build/libmoss.dylib \
+            cp ../CMoss/build/libmoss.dylib \
               "runtimes/${{ matrix.rid }}/native/"
           fi
 
