@@ -1,0 +1,65 @@
+# ==========================================
+# .NET Build Outputs & Caches
+# ==========================================
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+ARM/
+ARM64/
+[Bb]uild/build
+[Bb]uild[Ll]og.*
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ==========================================
+# Native C Shared Libraries & Symbols
+# ==========================================
+*.dll
+*.so
+*.so.*
+*.dylib
+*.pdb
+*.lib
+*.exp
+*.o
+*.obj
+
+# ==========================================
+# Generated Binding Wrappers (SWIG / CppSharp / ClangSharp)
+# ==========================================
+# Uncomment if you auto-generate P/Invoke wrappers into your source tree:
+# *_wrap.c
+# *_wrap.cxx
+# *PINVOKE.cs
+
+# ==========================================
+# Visual Studio, Rider & NuGet
+# ==========================================
+.vs/
+.idea/
+.vscode/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.sln.docstates
+.nuget/
+packages/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# ==========================================
+# OS Files
+# ==========================================
+*.swp
+*~
+.DS_Store
+Thumbs.db
